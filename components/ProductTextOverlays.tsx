@@ -57,7 +57,7 @@ export default function ProductTextOverlays({ product }: Props) {
             </OverlaySection>
 
             {/* Section 2: Features (Midway) - RIGHT ALIGNED */}
-            <OverlaySection progress={scrollYProgress} range={[0.3, 0.45]}>
+            <OverlaySection progress={scrollYProgress} range={[0.3, 0.40]}>
                 <div className="flex flex-col items-center md:items-end w-full text-center md:text-right pt-20 md:pt-0">
                     <h2 className="text-3xl md:text-6xl font-black mb-2 md:mb-4 text-gray-900 md:text-white drop-shadow-xl md:drop-shadow-2xl tracking-tighter leading-none">
                         {product.section1.title}
@@ -69,7 +69,7 @@ export default function ProductTextOverlays({ product }: Props) {
             </OverlaySection>
 
             {/* Section 3: Ingredients/Stats (Further down) - LEFT ALIGNED */}
-            <OverlaySection progress={scrollYProgress} range={[0.55, 0.7]}>
+            <OverlaySection progress={scrollYProgress} range={[0.50, 0.65]}>
                 <div className="flex flex-col items-center md:items-start w-full text-center md:text-left pt-20 md:pt-0">
                     <h2 className="text-3xl md:text-6xl font-black mb-2 md:mb-4 text-gray-900 md:text-white drop-shadow-xl md:drop-shadow-2xl tracking-tighter leading-none">
                         {product.section2.title}

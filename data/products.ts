@@ -40,8 +40,8 @@ export const products: Product[] = [
         subName: "THE SMOOTH CRUNCH",
         price: "₹20",
         description: "A symphony of rich cream and zesty onion, perfecly balanced for the ultimate snacking experience.",
-        folderPath: "/images/cream_onion",
-        totalFrames: 190,
+        folderPath: "/images/cream_onion_1080p",
+        totalFrames: 200,
         themeColor: "#4ade80", // green-400 equivalent approx
         gradient: "linear-gradient(135deg, #ecfccb 0%, #ffffff 100%)", // Lime to white
         features: ["Hand-picked Potatoes", "Zero Trans Fat", "Farm Fresh Onions"],

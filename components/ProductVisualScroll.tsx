@@ -67,8 +67,9 @@ export default function ProductVisualScroll({ product }: Props) {
 
         const loadFrame = (index: number) => {
             const img = new Image();
-            const frameNum = (index + 1).toString().padStart(4, "0");
-            img.src = `${product.folderPath}/${frameNum}.jpg`;
+            // New HD format: ezgif-frame-001.jpg
+            const frameNum = (index + 1).toString().padStart(3, "0");
+            img.src = `${product.folderPath}/ezgif-frame-${frameNum}.jpg`;
 
             img.onload = () => {
                 if (!active) return;
